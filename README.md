@@ -52,6 +52,12 @@ The pure geometry model is independent of the browser. [Model documentation](doc
 
 The official [ECMWF Code4Earth 2026 Challenge 12](https://github.com/ECMWFCode4Earth/Challenges_2026/issues/7) describes a more ambitious topology-safe geometry simplification problem. [IIT Bombay FOSSEE Geospatial Mapathon](https://geospatial.fossee.in/mapathon) provides broad context for developing useful mapping tools. This independent local toy examines one narrow mathematical idea from that broader field. It does not implement the challenge's Python interface, shared-boundary topology or vector-tile workflow and does not claim participation, eligibility, endorsement or challenge compliance. All fixture coordinates, SVG artwork and code are original. No participant data or external geospatial assets are included. See [provenance](docs/PROVENANCE.md).
 
+## Verified deployment evidence
+
+The [live Contour Splice source preview](https://brajesh31-dev.github.io/contour-splice/) was verified at commit [9341f38](https://github.com/brajesh31-dev/contour-splice/commit/9341f388b6b565b42434062c5a2e33034304274a). The [Pages functional and deployment run](https://github.com/brajesh31-dev/contour-splice/actions/runs/52302016312) and [CodeQL run](https://github.com/brajesh31-dev/contour-splice/actions/runs/52302016253) both passed. Ten direct live resource checks matched expected bytes; an unknown route returned HTTP 404.
+
+Actual live interactions on Ribbon stroke at tolerance four confirmed thirteen original vertices, nine recursive retained and eight exact retained, with maximum assigned error displayed as 3.536 units. Switching to Exact min-link updated the SVG and receipt to eight retained vertices. Pinning Vertex 2 (12, 40) required nine exact retained vertices with one interior pin; Undo restored eight retained and zero interior pins. These are observed results for invented planar data, not a geographic or topology-preservation claim. See [hosted and live verification evidence](docs/TESTING.md#verified-hosted-and-live-evidence).
+
 ## Documentation
 
 - [Exact local error and algorithm model](docs/MODEL.md)
