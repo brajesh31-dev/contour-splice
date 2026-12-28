@@ -1,0 +1,16 @@
+name: Functional issue
+description: Reproduce a fictional stroke comparison or interaction problem.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Stroke, tolerance, method and pins
+      description: Only the invented unitless fixtures; do not share real locations.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed geometry output
+    validations:
+      required: true
