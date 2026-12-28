@@ -1,0 +1,3 @@
+# Support
+
+Report a reproducible issue using the fictional stroke name, tolerance, selected method, pinned positions and expected/actual retained counts or errors. For layout issues include browser version, viewport width and motion preference. Do not include actual geographic coordinates, private geometry, sensitive sites or credentials. Read [model](docs/MODEL.md) for the discrete deviation predicate and [testing](docs/TESTING.md) for retry and anchor behavior. Security concerns should follow [security guidance](SECURITY.md). This preview does not provide a production map or surveying service.
