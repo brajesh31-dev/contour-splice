@@ -1,0 +1,10 @@
+name: Model or documentation correction
+description: Suggest an exact correction to the local geometric predicate.
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Concern and independent expected result
+      description: Use invented planar points only.
+    validations:
+      required: true
